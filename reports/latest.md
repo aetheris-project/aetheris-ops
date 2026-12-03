@@ -1,10 +1,10 @@
 # Aetheris host report
 
-Scan time: 2026-12-01 22:36:02 UTC
+Scan time: 2026-12-03 03:47:20 UTC
 
 ## Host
 
-- Hostname: `runnervm3lb7s`
+- Hostname: `runnervm5g69j`
 - Platform: `Linux 7.0.0-1020-azure` (`x86_64`)
 - Uptime: 0.0 hours
 - CPU cores: 4
@@ -25,7 +25,12 @@ Scan time: 2026-12-01 22:36:02 UTC
 
 | Manager | Package | Current | Available |
 | --- | --- | --- | --- |
-| apt | firefox | 160.0.1+build1-0ubuntu0.26.04.1~mt1 | 1:1snap1-0ubuntu9.1 |
+| apt | firefox | 161.0+build1-0ubuntu0.26.04.1~mt1 | 1:1snap1-0ubuntu9.1 |
+| apt | linux-azure | 7.0.0-1020.21 | 7.0.0-1021.22 |
+| apt | linux-cloud-tools-azure | 7.0.0-1020.21 | 7.0.0-1021.22 |
+| apt | linux-headers-azure | 7.0.0-1020.21 | 7.0.0-1021.22 |
+| apt | linux-image-azure | 7.0.0-1020.21 | 7.0.0-1021.22 |
+| apt | linux-tools-azure | 7.0.0-1020.21 | 7.0.0-1021.22 |
 
 ---
 
