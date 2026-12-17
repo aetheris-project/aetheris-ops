@@ -1,11 +1,11 @@
 # Aetheris host report
 
-Scan time: 2026-12-16 15:23:21 UTC
+Scan time: 2026-12-17 10:57:11 UTC
 
 ## Host
 
-- Hostname: `ip-10-0-129-81`
-- Platform: `Linux 7.0.0-1021-aws` (`x86_64`)
+- Hostname: `runnervm5g69j`
+- Platform: `Linux 7.0.0-1020-azure` (`x86_64`)
 - Uptime: 0.0 hours
 - CPU cores: 4
 - Python: 3.12.16
@@ -25,22 +25,12 @@ Scan time: 2026-12-16 15:23:21 UTC
 
 | Manager | Package | Current | Available |
 | --- | --- | --- | --- |
-| apt | binutils-common | 2.46-3ubuntu2.1 | 2.46-3ubuntu2.2 |
-| apt | binutils-x86-64-linux-gnu | 2.46-3ubuntu2.1 | 2.46-3ubuntu2.2 |
-| apt | binutils | 2.46-3ubuntu2.1 | 2.46-3ubuntu2.2 |
-| apt | firefox | 162.0+build1-0ubuntu0.26.04.1~mt1 | 1:1snap1-0ubuntu9.1 |
-| apt | libarchive13t64 | 3.8.5-1ubuntu2.3 | 3.8.5-1ubuntu2.4 |
-| apt | libbinutils | 2.46-3ubuntu2.1 | 2.46-3ubuntu2.2 |
-| apt | libctf-nobfd0 | 2.46-3ubuntu2.1 | 2.46-3ubuntu2.2 |
-| apt | libctf0 | 2.46-3ubuntu2.1 | 2.46-3ubuntu2.2 |
-| apt | libgprofng0 | 2.46-3ubuntu2.1 | 2.46-3ubuntu2.2 |
-| apt | libpango-1.0-0 | 1.57.0-1 | 1.57.0-1ubuntu0.1 |
-| apt | libpangocairo-1.0-0 | 1.57.0-1 | 1.57.0-1ubuntu0.1 |
-| apt | libpangoft2-1.0-0 | 1.57.0-1 | 1.57.0-1ubuntu0.1 |
-| apt | libsframe3 | 2.46-3ubuntu2.1 | 2.46-3ubuntu2.2 |
-| apt | nginx-common | 1.28.3-2ubuntu1.14 | 1.28.3-2ubuntu1.16 |
-| apt | nginx | 1.28.3-2ubuntu1.14 | 1.28.3-2ubuntu1.16 |
-| apt | rust-coreutils | 0.10.0-1ubuntu2~26.04.1 | 0.10.0-1ubuntu2~26.04.2 |
+| apt | firefox | 161.0+build1-0ubuntu0.26.04.1~mt1 | 1:1snap1-0ubuntu9.1 |
+| apt | linux-azure | 7.0.0-1020.21 | 7.0.0-1021.22 |
+| apt | linux-cloud-tools-azure | 7.0.0-1020.21 | 7.0.0-1021.22 |
+| apt | linux-headers-azure | 7.0.0-1020.21 | 7.0.0-1021.22 |
+| apt | linux-image-azure | 7.0.0-1020.21 | 7.0.0-1021.22 |
+| apt | linux-tools-azure | 7.0.0-1020.21 | 7.0.0-1021.22 |
 
 ---
 
