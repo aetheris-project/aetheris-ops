@@ -1,11 +1,11 @@
 # Aetheris host report
 
-Scan time: 2026-12-18 10:31:57 UTC
+Scan time: 2026-12-19 10:00:57 UTC
 
 ## Host
 
-- Hostname: `ip-10-0-131-242`
-- Platform: `Linux 7.0.0-1021-aws` (`x86_64`)
+- Hostname: `runnervmee2he`
+- Platform: `Linux 7.0.0-1024-azure` (`x86_64`)
 - Uptime: 0.0 hours
 - CPU cores: 4
 - Python: 3.12.16
